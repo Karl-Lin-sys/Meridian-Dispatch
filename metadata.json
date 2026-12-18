@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Dispatch",
+  "description": "Real-time travel and event briefing planner powered by Google Search grounding for seasonal highlights, local advisories, and cited recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
